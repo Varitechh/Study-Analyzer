@@ -1,6 +1,5 @@
 # 🚀 Smart Study Analyzer (My Learning Journey)
 
----
 
 ## 🇺🇸 English: My Journey & The Project
 

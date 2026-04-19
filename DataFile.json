@@ -1,0 +1,14 @@
+[
+    {
+        "session_name": "Math",
+        "session_topic": "Triangles",
+        "session_study_time": 60,
+        "session_solved_questions_number": 100
+    },
+    {
+        "session_name": "Geography",
+        "session_topic": "Mountains",
+        "session_study_time": 10,
+        "session_solved_questions_number": 1
+    }
+]
